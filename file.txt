@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 hello
+=======
+hii
+this is file
+hello sir
+good morning
+hisudeep
+>>>>>>> 90ff2fbbdf9d0fa6ff8f9fd2f42fd0d2efbcad6b
